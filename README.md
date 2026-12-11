@@ -1,9 +1,13 @@
-# Resume
+<p align="center">
+  <img src="assets/banner.svg" alt="CV Pipeline — Single YAML source rendered with Typst and tested against 6 PDF extractors" width="100%" />
+</p>
 
-[![Build CV](https://github.com/0xDSousa/resume/actions/workflows/build-cv.yml/badge.svg)](https://github.com/0xDSousa/resume/actions/workflows/build-cv.yml)
-[![Typst](https://img.shields.io/badge/typeset%20with-Typst-239DAD?style=flat-square&logo=typst&logoColor=white)](https://typst.app/)
-[![ATS Tested](https://img.shields.io/badge/ATS%20extractors-6%20tested-10B981?style=flat-square)](#structure)
-[![License](https://img.shields.io/badge/tooling-MIT-22C55E?style=flat-square)](LICENSE)
+<p align="center">
+  <a href="https://github.com/0xDSousa/resume/actions/workflows/build-cv.yml"><img src="https://github.com/0xDSousa/resume/actions/workflows/build-cv.yml/badge.svg" alt="Build CV" /></a>
+  <a href="https://typst.app/"><img src="https://img.shields.io/badge/typeset%20with-Typst-239DAD?style=flat-square&logo=typst&logoColor=white" alt="Typst" /></a>
+  <a href="#structure"><img src="https://img.shields.io/badge/ATS%20extractors-6%20tested-10B981?style=flat-square" alt="6 ATS Extractors Tested" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/tooling-MIT-22C55E?style=flat-square" alt="MIT License" /></a>
+</p>
 
 Code-based, ATS-friendly CV driven by a single YAML source (`cv.yaml`) and rendered with [Typst](https://typst.app/).
 
