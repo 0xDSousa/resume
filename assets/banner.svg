@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 240" width="860" height="240" role="img" aria-label="Resume — YAML + Typst CV pipeline tested against 6 PDF extractors">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="55%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#0B232B" />
+    </linearGradient>
+    <radialGradient id="glowA" cx="18%" cy="35%" r="36%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowB" cx="85%" cy="80%" r="42%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2DD4BF" />
+      <stop offset="55%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#818CF8" />
+    </linearGradient>
+    <linearGradient id="titleAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2DD4BF" />
+      <stop offset="100%" stop-color="#60A5FA" />
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="858" height="238" rx="22" fill="url(#bg)" stroke="#1E293B" stroke-width="2" />
+  <rect x="1" y="1" width="858" height="238" rx="22" fill="url(#glowA)" />
+  <rect x="1" y="1" width="858" height="238" rx="22" fill="url(#glowB)" />
+
+  <!-- Subtle corner document lines -->
+  <g opacity="0.13" stroke="#2DD4BF" stroke-width="2.5" stroke-linecap="round">
+    <line x1="760" y1="42" x2="812" y2="42" />
+    <line x1="772" y1="54" x2="812" y2="54" />
+    <line x1="784" y1="66" x2="812" y2="66" />
+  </g>
+
+  <!-- Emblem: Halo ring + Typst CV document -->
+  <g transform="translate(118, 120)">
+    <circle cx="0" cy="0" r="64" fill="#0F172A" opacity="0.9" />
+    <circle cx="0" cy="0" r="60" fill="none" stroke="url(#ringGrad)" stroke-width="7" stroke-linecap="round" stroke-dasharray="312 66" transform="rotate(-18)" />
+    <circle cx="43" cy="-42" r="9" fill="#2DD4BF" />
+    <circle cx="43" cy="-42" r="14" fill="#2DD4BF" opacity="0.22" />
+
+    <rect x="-26" y="-34" width="52" height="68" rx="8" fill="#0B1324" stroke="url(#ringGrad)" stroke-width="3.4" />
+    <rect x="-16" y="-21" width="24" height="5" rx="2.5" fill="#2DD4BF" />
+    <rect x="-16" y="-9" width="32" height="4" rx="2" fill="#94A3B8" opacity="0.85" />
+    <rect x="-16" y="1" width="27" height="4" rx="2" fill="#94A3B8" opacity="0.65" />
+    <rect x="-16" y="11" width="32" height="4" rx="2" fill="#94A3B8" opacity="0.65" />
+    <rect x="-16" y="21" width="20" height="4" rx="2" fill="#60A5FA" opacity="0.9" />
+  </g>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="220" y="95" font-size="50" font-weight="800" letter-spacing="-1.1" fill="#F8FAFC">
+      CV <tspan fill="url(#titleAccent)">Pipeline</tspan>
+    </text>
+    <text x="222" y="129" font-size="16.5" font-weight="400" fill="#94A3B8">
+      Single YAML source rendered with Typst &amp; tested against 6 PDF extractors
+    </text>
+
+    <g transform="translate(220, 152)">
+      <rect x="0" y="0" width="560" height="42" rx="21" fill="#0F172A" stroke="#1E293B" stroke-width="1.5" />
+      <circle cx="24" cy="21" r="5" fill="#2DD4BF" />
+      <text x="42" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="500" fill="#E2E8F0">
+        cv.yaml → template.typ <tspan fill="#64748B">· 4 PDF variants</tspan>
+      </text>
+      <rect x="456" y="10" width="90" height="22" rx="11" fill="#2DD4BF" opacity="0.16" />
+      <text x="501" y="25" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="0.7" fill="#2DD4BF">149 TESTS</text>
+    </g>
+  </g>
+</svg>
