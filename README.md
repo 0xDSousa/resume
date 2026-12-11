@@ -1,5 +1,10 @@
 # Resume
 
+[![Build CV](https://github.com/0xDSousa/resume/actions/workflows/build-cv.yml/badge.svg)](https://github.com/0xDSousa/resume/actions/workflows/build-cv.yml)
+[![Typst](https://img.shields.io/badge/typeset%20with-Typst-239DAD?style=flat-square&logo=typst&logoColor=white)](https://typst.app/)
+[![ATS Tested](https://img.shields.io/badge/ATS%20extractors-6%20tested-10B981?style=flat-square)](#structure)
+[![License](https://img.shields.io/badge/tooling-MIT-22C55E?style=flat-square)](LICENSE)
+
 Code-based, ATS-friendly CV driven by a single YAML source (`cv.yaml`) and rendered with [Typst](https://typst.app/).
 
 ## Latest PDF
@@ -43,6 +48,14 @@ make clean         # Remove generated build/ outputs
 - `scripts/ats_audit.py` — Audits generated PDFs with `pdftotext` and `pypdf` (checks page limit, ligatures, icon glyphs, hyphen breaks, clickable links, and text parity across variants)
 - `tests/test_ats_extractors.py` — `pytest` suite verifying every PDF variant across 6 distinct PDF extractors (Poppler raw, Poppler layout, `pypdf`, `pdfminer.six`, `PyMuPDF`, `pypdfium2`)
 - `.github/workflows/build-cv.yml` — Builds all 4 PDFs on `v*` tag pushes (or manual dispatch), runs the strict ATS audit + 6-extractor test suite, uploads PDFs as workflow artifacts, and publishes a GitHub Release
+
+## Using This Template
+
+The Typst layout, build tooling, and 6-extractor ATS test suite are MIT-licensed if you want to adapt them for your own CV:
+
+1. Fork or clone this repository (`git clone https://github.com/0xDSousa/resume.git`).
+2. Replace `cv.yaml` with your own details and swap (or omit) `assets/photo.jpg`.
+3. Run `make test` to build all variants and verify ATS text extraction across all 6 PDF parsers.
 
 ## License
 
